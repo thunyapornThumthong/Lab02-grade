@@ -22,9 +22,10 @@ class GradePage extends StatelessWidget {
   const GradePage({super.key});
 
   final List<Student> students = const [
-    Student(name: 'Nok Srisuk', nickname: 'Nok', score: 85),
-    Student(name: 'Somchai Jaidee', nickname: 'Chai', score: 79.5),
-    Student(name: 'Supitcha Thongdee', score: 49.5),
+    Student(name: 'Pawarit', nickname: 'Pai', score: 40),
+    Student(name: 'Somchai Jaidee', nickname: 'Chai', score: 79.9),
+    Student(name: 'Ms.GPT very smart heart xdxdxdxdxdxdxdxdxdxdxdxd lnwzaaaaaaaaa ', score: 95.5),
+    Student(name: 'Ms.Gemini', score: 105),
   ];
 
   @override
@@ -104,22 +105,20 @@ class ResultCard extends StatelessWidget {
               child: Text(student.grade),
             ),
             const SizedBox(width: 16),
-            Expanded(
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    student.displayName,
-                    style: const TextStyle(
-                      fontSize: 18,
-                      fontWeight: FontWeight.bold,
-                    ),
+            Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  student.displayName,
+                  style: const TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
                   ),
-                  Text('Score: ${student.score}'),
-                  Text('Grade: ${student.grade}'),
-                ],
-              ),
+                ),
+                Text('Score: ${student.score}'),
+                Text('Grade: ${student.grade}'),
+              ],
             ),
           ],
         ),
