@@ -1,7 +1,6 @@
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:lab02_grade/grade.dart';
-
+import 'package:lab02_grade/67116004_L2_grade.dart';
 // Unit tests for lib/grade.dart.
 void main() {
   group('gradeFor (Step 1)', () {
